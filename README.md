@@ -126,7 +126,7 @@ Pull requests welcome for:
 
 ## License
 
-MIT
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — Free for personal and open-source use. Commercial use requires permission from the author.
 
 ## Author
 

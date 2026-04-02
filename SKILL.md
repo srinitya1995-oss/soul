@@ -1,7 +1,7 @@
 ---
 name: soul
 description: Emotional quality scoring for AI-generated UI. Use when designing, reviewing, or critiquing any user interface. Replaces pixel-based evaluation with 7 emotional-impact tests. Triggers on "design", "review UI", "check quality", "does this look good", "rate this", "soul check", "vibe check", or any design critique request.
-license: MIT
+license: CC BY-NC-SA 4.0
 metadata:
   author: srinitya
   version: "1.0.0"
